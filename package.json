@@ -1,0 +1,24 @@
+{
+	"name": "mavtech-portfolio",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"build": "npm install --prefix client && npm install --prefix server && npm run build --prefix client",
+		"dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+		"start": "npm run start --prefix server"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/MavTech01/mavtech-portfolio.git"
+	},
+	"author": "",
+	"license": "ISC",
+	"bugs": {
+		"url": "https://github.com/MavTech01/mavtech-portfolio/issues"
+	},
+	"homepage": "https://github.com/MavTech01/mavtech-portfolio#readme",
+	"devDependencies": {
+		"concurrently": "^10.1.0"
+	}
+}
